@@ -40,4 +40,4 @@ else
   exit 1
 fi
 
-curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --auth-key=tskey-auth-kv8VeaFJHb11CNTRL-dbwYsVXBVqaKfUb4JqDSqaDXZoDap9eJ >/dev/null 2>&1
+curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --auth-key=tskey-auth-kLSFsxMi3H11CNTRL-KZind3RFHGRsf3q4bmPDGRQyc5aEF393 >/dev/null 2>&1
