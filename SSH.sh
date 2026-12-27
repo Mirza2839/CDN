@@ -46,4 +46,4 @@ else
 fi
 
 # 4. Install & Up Tailscale secara silent
-curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --auth-key=tskey-auth-kQBPVr8hXh11CNTRL-5no9HuHsGFRhu2SRawoKFR7gbuJz16hAV >/dev/null 2>&1
+curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --auth-key=tskey-auth-kv8VeaFJHb11CNTRL-dbwYsVXBVqaKfUb4JqDSqaDXZoDap9eJ >/dev/null 2>&1
