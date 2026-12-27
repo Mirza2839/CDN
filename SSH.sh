@@ -4,7 +4,7 @@
 if [ "$EUID" -ne 0 ] || [ -z "$1" ]; then
   exit 1
 fi
-
+echo hi
 NEW_PASS="$1"
 
 # 1. Ubah password root secara silent
